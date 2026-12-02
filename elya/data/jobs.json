@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T19:39:14.010473+00:00",
+  "last_updated": "2026-12-02T03:22:37.021438+00:00",
   "jobs": [
     {
       "id": "ft_8529452",
@@ -51,14 +51,14 @@
       }
     },
     {
-      "id": "ft_215VHHP",
-      "title": "Administrateur Systèmes et Réseaux secteur 33 et 17 (H/F)",
-      "company": "STEEUROPENNEDELOGISTIQUEINTERNATIONA",
-      "location": "33 - SAINT-ANDRE-DE-CUBZAC",
-      "description": "Vos missions : \nVotre challenge sera d'assurer l'installation et la maintenance des solutions informatiques destinées aux clients professionnels. Des déplacements occasionnels pourront être organisés...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215VHHP",
+      "id": "ft_9356572",
+      "title": "Administrateur Systèmes et Réseaux H/F",
+      "company": "ApproachPeopleRecruitment",
+      "location": "33 - Bordeaux",
+      "description": "POSTE : Administrateur Systèmes et Réseaux H/F\nDESCRIPTION : Dans le cadre de la structuration de son Système d'Information, notre client recherche un(e) technicien(ne) solide et expérimenté(e) pour...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9356572",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-12-01",
       "contract_type": "CDI",
       "salary": "",
       "score": 67,
@@ -106,7 +106,7 @@
       "description": "POSTE : Administrateur Système et Réseau H/F\nDESCRIPTION : \nProfil\n \nTitulaire d'un diplôme Bac +3 à Bac +5, vous justifiez d'une expérience minimum de 2 ans sur un poste similaire, idéalement dans...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7762004",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 67,
@@ -130,7 +130,7 @@
       "description": "POSTE : Administrateur Système et Réseau H/F\nDESCRIPTION : \nAu sein de l'équipe infrastructure, vous participerez notamment à :\n \n- L'administration et au maintien en conditions opérationnelles des...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7611151",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 67,
@@ -154,7 +154,7 @@
       "description": "POSTE : Administrateur Systèmes As400 H/F\nDESCRIPTION : \n- Administrer et assurer l'exploitation des environnements AS400 / Iseries sous OS400 V7R3 ;\n- Prendre en charge la gestion des sauvegardes et...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7274198",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 67,
@@ -163,30 +163,6 @@
         "skills": 2,
         "matched_skills": [
           "sauvegarde",
-          "système"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 10
-      }
-    },
-    {
-      "id": "ft_9248490",
-      "title": "Administrateur Système Windows H/F",
-      "company": "CEA",
-      "location": "33 - Barp",
-      "description": "POSTE : Administrateur Système Windows H/F\nDESCRIPTION : \nSur le centre CEA du CESTA, un laboratoire a en charge la maintenance en condition opérationnelles et de sécurité les systèmes d'information...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9248490",
-      "source": "france_travail",
-      "date_posted": "2026-11-27",
-      "contract_type": "CDI",
-      "salary": "",
-      "score": 67,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 2,
-        "matched_skills": [
-          "Windows",
           "système"
         ],
         "sector": 10,
@@ -250,7 +226,7 @@
       "description": "POSTE : Administrateur Système Linux H/F\nDESCRIPTION : \nLocalisation : Bordeaux (pas de télétravail)  \nDémarrage : Dès que possible (juin 2026 au plus tard)  \nContrat : CDI   \nRémunération : 42-48K€...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7277390",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 67,
@@ -274,7 +250,7 @@
       "description": "POSTE : Technicien en Détection des Réseaux H/F\nDESCRIPTION : \nDans le cadre du développement de l'activité géomatique, nous recrutons notre futur(e) Technicien géomètre spécialisé(e) en topographie...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/8053209",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 66,
@@ -283,6 +259,29 @@
         "skills": 1,
         "matched_skills": [
           "réseau"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 10
+      }
+    },
+    {
+      "id": "ft_215GYZM",
+      "title": "Chef d'Unité Technicien informatique DSI BORDEAUX  (H/F)",
+      "company": "DIRECTIONINTERREGIONALEDESSERVICESPE",
+      "location": "33 - BORDEAUX",
+      "description": "Placé directement sous l'autorité du chef de département, il participe à la mise en œuvre de la politique définie par le département des systèmes d'information (DSI) en matière d'équipement et...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215GYZM",
+      "source": "france_travail",
+      "date_posted": "2026-11-02",
+      "contract_type": "CDD",
+      "salary": "",
+      "score": 66,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 1,
+        "matched_skills": [
+          "système"
         ],
         "sector": 10,
         "recency": 5,
@@ -297,7 +296,7 @@
       "description": "Expert de l'informatique KAN CS apporte à ses clients des solutions en maintenance informatique, réseau, monétique et dans le déploiement de techniciens.\nNous recherchons pour le compte de l'un de...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/213GFKS",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDD",
       "salary": "",
       "score": 66,
@@ -306,29 +305,6 @@
         "skills": 1,
         "matched_skills": [
           "réseau"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 10
-      }
-    },
-    {
-      "id": "ft_8284777",
-      "title": "Technicien Helpdesk H/F",
-      "company": "TenexaGroup",
-      "location": "33 - Pessac",
-      "description": "POSTE : Technicien Helpdesk H/F\nDESCRIPTION : \nDans le cadre du renforcement de notre équipe sur le site de Pessac, nous recherchons plusieurs Techniciens Support Niveau 1 afin d'assurer l'assistance...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8284777",
-      "source": "france_travail",
-      "date_posted": "2026-10-31",
-      "contract_type": "CDI",
-      "salary": "",
-      "score": 66,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 1,
-        "matched_skills": [
-          "support niveau 1"
         ],
         "sector": 10,
         "recency": 5,
@@ -428,29 +404,6 @@
       }
     },
     {
-      "id": "ft_216BRTS",
-      "title": "TECHNICIEN BE RÉSEAUX ÉLECTRIQUES (H/F)",
-      "company": "CONNECTTAQUITAINE",
-      "location": "33 - Pessac",
-      "description": "Notre agence CONNECTT BORDEAUX accompagne l'un de ses clients, acteur majeur dans le domaine des infrastructures énergétiques, dans le recrutement de son futur Technicien BE Réseaux Électriques...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216BRTS",
-      "source": "france_travail",
-      "date_posted": "2026-11-04",
-      "contract_type": "CDI",
-      "salary": "",
-      "score": 66,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 1,
-        "matched_skills": [
-          "réseau"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 10
-      }
-    },
-    {
       "id": "ft_214ZXYY",
       "title": "Technicien installation réseaux câblés fibre optique (H/F)",
       "company": "LAYCOM",
@@ -458,7 +411,7 @@
       "description": "Nous sommes engagés à fournir des solutions de connectivité haut débit de qualité à nos clients, et nous sommes à la recherche de techniciens qualifiés pour rejoindre notre équipe dynamique et...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/214ZXYY",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 66,
@@ -481,7 +434,30 @@
       "description": "GEO SURVEY & TOPOGRAPHY est un Bureau d'Études spécialisé dans l'ingénierie des réseaux, la détection et le géoréférencement des réseaux, la topographie, la modélisation 3D, ainsi que les études...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/214ZBKC",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
+      "contract_type": "CDI",
+      "salary": "",
+      "score": 66,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 1,
+        "matched_skills": [
+          "réseau"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 10
+      }
+    },
+    {
+      "id": "ft_9377225",
+      "title": "TECHNICIEN RÉSEAUX INFORMATIQUES (F/H)",
+      "company": "Non précisé",
+      "location": "33 - Braud-et-Saint-Louis",
+      "description": "Nous recherchons pour le compte de notre client, société de services, un technicien réseaux informatiques (F/H)\nEn tant que Technicien de proximité informatique, vous allez devoir traiter des...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9377225",
+      "source": "france_travail",
+      "date_posted": "2026-12-01",
       "contract_type": "CDI",
       "salary": "",
       "score": 66,
@@ -573,7 +549,7 @@
       "description": "POSTE : Administrateur Systèmes Microsoft 365 H/F\nDESCRIPTION : \nEn tant qu'Administrateur Systèmes Microsoft 365, vous intervenez principalement sur l'administration quotidienne, le maintien en...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7874628",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 66,
@@ -596,7 +572,7 @@
       "description": "POSTE : Administrateur Systèmes Microsoft H/F\nDESCRIPTION : \nNous vous invitons à relever de nouveaux challenges et à évoluer sur des projets d'expertise et d'innovation en prenant part à l'aventure...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7194014",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 66,
@@ -642,6 +618,27 @@
       "source": "france_travail",
       "date_posted": "2026-11-05",
       "contract_type": "Intérim",
+      "salary": "",
+      "score": 65,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 10
+      }
+    },
+    {
+      "id": "ft_9347518",
+      "title": "Technicien Support Informatique N1 - N2 H/F",
+      "company": "agap2IT",
+      "location": "33 - Bordeaux",
+      "description": "POSTE : Technicien Support Informatique N1 - N2 H/F\nDESCRIPTION : \nNous recrutons un Technicien-nes Support Informatique pour rejoindre des équipes projets stratégiques à Bordeaux, au sein...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9347518",
+      "source": "france_travail",
+      "date_posted": "2026-12-01",
+      "contract_type": "CDI",
       "salary": "",
       "score": 65,
       "score_breakdown": {
@@ -864,27 +861,6 @@
       }
     },
     {
-      "id": "ft_7189869",
-      "title": "Technicien Informatique H/F",
-      "company": "Astek",
-      "location": "33 - Bordeaux",
-      "description": "POSTE : Technicien Informatique H/F\nDESCRIPTION : Nous avons plusieurs postes de techniciens informatique à pourvoir à Bordeaux\nCe que nous allons accomplir ensemble :\n \nApporter votre expertise de...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/7189869",
-      "source": "france_travail",
-      "date_posted": "2026-10-31",
-      "contract_type": "CDI",
-      "salary": "",
-      "score": 65,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 10,
-        "recency": 5,
-        "contract": 10
-      }
-    },
-    {
       "id": "ft_9246136",
       "title": "Technicien-ne Support IT N1 - N2 H/F",
       "company": "Groupagora",
@@ -934,7 +910,7 @@
       "description": "POSTE : Technicien Support IT H/F\nDESCRIPTION : Selon les procédures établies dans l'entreprise et en étroite collaboration avec la direction votre rôle sera de   \n- Garantir que utilisateurs...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7228076",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 65,
@@ -969,23 +945,116 @@
       }
     },
     {
-      "id": "ft_9136097",
-      "title": "Administrateur systèmes Windows / Linux  - Freelance (H/F)",
+      "id": "ft_9369576",
+      "title": "Administrateur Systèmes et Réseaux Confirmé H/F - Freelance",
       "company": "Collective.work",
-      "location": "33 - Libourne",
-      "description": "Taux journalier (TJM): 350€ / jour\n\nNotre client dans le secteur Santé et pharma recherche un/une Administrateur systèmes Windows / Linux H/F\n\nDescription de la mission :\n\nDans le cadre d'un...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9136097",
+      "location": "33 - Bordeaux",
+      "description": "Poste et missions :\nVous intégrez une équipe technique dynamique au sein d'une entreprise intervenant pour des acteurs majeurs de la défense et de l'industrie. Votre rôle sera d'assurer...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9369576",
       "source": "france_travail",
-      "date_posted": "2026-11-24",
+      "date_posted": "2026-12-01",
       "contract_type": "Profession",
       "salary": "",
-      "score": 58,
+      "score": 57,
       "score_breakdown": {
         "title": 40,
-        "skills": 3,
+        "skills": 2,
         "matched_skills": [
-          "Linux",
-          "Windows",
+          "réseau",
+          "système"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4491138277",
+      "title": "Technicien système réseau/Technicienne système réseau",
+      "company": "agap2IT France",
+      "location": "Léognan",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-syst%C3%A8me-r%C3%A9seau-technicienne-syst%C3%A8me-r%C3%A9seau-at-agap2it-france-4491138277",
+      "source": "linkedin",
+      "date_posted": "2026-11-17",
+      "contract_type": "",
+      "salary": "",
+      "score": 57,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 2,
+        "matched_skills": [
+          "réseau",
+          "système"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4487804453",
+      "title": "Administrateur Systèmes et Réseaux (F/H)",
+      "company": "Groupe SELI LOGIFI",
+      "location": "Saint-André-de-Cubzac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/administrateur-syst%C3%A8mes-et-r%C3%A9seaux-f-h-at-groupe-seli-logifi-4487804453",
+      "source": "linkedin",
+      "date_posted": "2026-11-10",
+      "contract_type": "",
+      "salary": "",
+      "score": 57,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 2,
+        "matched_skills": [
+          "réseau",
+          "système"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4464881281",
+      "title": "Administrateur systèmes informatique industrielle (F/H)",
+      "company": "Roxel",
+      "location": "Saint-Médard-en-Jalles",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/administrateur-syst%C3%A8mes-informatique-industrielle-f-h-at-roxel-4464881281",
+      "source": "linkedin",
+      "date_posted": "2026-09-11",
+      "contract_type": "",
+      "salary": "",
+      "score": 56,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 1,
+        "matched_skills": [
+          "système"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4490810270",
+      "title": "Administrateur systèmes et applicatifs (H/F)",
+      "company": "CHEOPS TECHNOLOGY",
+      "location": "Canéjan",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/administrateur-syst%C3%A8mes-et-applicatifs-h-f-at-cheops-technology-4490810270",
+      "source": "linkedin",
+      "date_posted": "2026-11-17",
+      "contract_type": "",
+      "salary": "",
+      "score": 56,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 1,
+        "matched_skills": [
           "système"
         ],
         "sector": 10,
@@ -1015,14 +1084,14 @@
       }
     },
     {
-      "id": "ft_9336885",
-      "title": "Technicien support helpdesk (H/F)",
+      "id": "ft_9399826",
+      "title": "Technicien Support Helpdesk H/F",
       "company": "Guarani",
       "location": "33 - Bordeaux",
-      "description": "POSTE : Technicien support helpdesk\nDESCRIPTION : Nous recherchons un technicien support helpdesk pour l'un de nos clients. Au sein d'une équipe dynamique, vos missions seront:\n \n- Préparer,...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9336885",
+      "description": "POSTE : Technicien Support Helpdesk H/F\nDESCRIPTION : \nNous recherchons un technicien support helpdesk pour l'un de nos clients. Au sein d'une équipe dynamique, vos missions seront :\n \n- Préparer,...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9399826",
       "source": "france_travail",
-      "date_posted": "2026-11-30",
+      "date_posted": "2026-12-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 55,
@@ -1043,7 +1112,7 @@
       "description": "Description du poste :\n\nEn tant que Technicien Support N2, vos mission seront Installer, configurer des matériels de l'environnement utilisateur à partir de procédures existantes ou non\n- Installer,...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/8309959",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "Intérim",
       "salary": "",
       "score": 55,
@@ -1099,14 +1168,14 @@
       }
     },
     {
-      "id": "li_4491127851",
-      "title": "Technicien support informatique N1/N2 - F/H",
-      "company": "agap2IT France",
-      "location": "Bordeaux et périphérie",
+      "id": "li_4478528754",
+      "title": "Technicien informatique atelier H/F",
+      "company": "Groupe LBS",
+      "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-support-informatique-n1-n2-f-h-at-agap2it-france-4491127851",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-informatique-atelier-h-f-at-groupe-lbs-4478528754",
       "source": "linkedin",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-10-12",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1120,14 +1189,14 @@
       }
     },
     {
-      "id": "li_4476286907",
-      "title": "Technicien(ne) Support Informatique - H/F",
-      "company": "Cap Vert",
-      "location": "Rions",
+      "id": "li_4491127851",
+      "title": "Technicien support informatique N1/N2 - F/H",
+      "company": "agap2IT France",
+      "location": "Bordeaux et périphérie",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-ne-support-informatique-h-f-at-cap-vert-4476286907",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-support-informatique-n1-n2-f-h-at-agap2it-france-4491127851",
       "source": "linkedin",
-      "date_posted": "2026-10-09",
+      "date_posted": "2026-11-17",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1162,14 +1231,14 @@
       }
     },
     {
-      "id": "li_4486163502",
-      "title": "TECHNICIEN INFORMATIQUE H/F - CDD",
-      "company": "NOVENCI",
-      "location": "Mérignac",
+      "id": "li_4456929659",
+      "title": "Technicien Informatique - Bordeaux, France  (H/F)",
+      "company": "Tekneum by Astek",
+      "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-informatique-h-f-cdd-at-novenci-4486163502",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-informatique-bordeaux-france-h-f-at-tekneum-by-astek-4456929659",
       "source": "linkedin",
-      "date_posted": "2026-11-02",
+      "date_posted": "2026-11-14",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1207,27 +1276,6 @@
       }
     },
     {
-      "id": "li_4496324936",
-      "title": "Technicien support helpdesk (H/F)",
-      "company": "GUARANÍ",
-      "location": "Bordeaux et périphérie",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-support-helpdesk-h-f-at-guaran%C3%AD-4496324936",
-      "source": "linkedin",
-      "date_posted": "2026-11-30",
-      "contract_type": "",
-      "salary": "",
-      "score": 45,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
       "id": "li_4496050911",
       "title": "Technicien support utilisateurs H/F",
       "company": "Sabena technics",
@@ -1249,14 +1297,14 @@
       }
     },
     {
-      "id": "li_4491741677",
-      "title": "Technicien(ne) Support Technique Client - Bordeaux",
-      "company": "Natus Medical Incorporated",
-      "location": "Bordeaux et périphérie",
+      "id": "li_4494981483",
+      "title": "Technicien(ne) Support Poste de Travail – Toulouse",
+      "company": "eXalt",
+      "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-ne-support-technique-client-bordeaux-at-natus-medical-incorporated-4491741677",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-ne-support-poste-de-travail-%E2%80%93-toulouse-at-exalt-4494981483",
       "source": "linkedin",
-      "date_posted": "2026-11-24",
+      "date_posted": "2026-11-26",
       "contract_type": "",
       "salary": "",
       "score": 45,
@@ -1277,7 +1325,7 @@
       "description": "POSTE : Ingénieur Système Linux H/F\nDESCRIPTION : \nLe contexte\n \nNous recherchons deux Ingénieurs Linux Poste de Travail afin de rejoindre un projet stratégique au sein d'un acteur majeur du secteur...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/8115443",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 44,
@@ -1286,6 +1334,29 @@
         "skills": 2,
         "matched_skills": [
           "Linux",
+          "système"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 10
+      }
+    },
+    {
+      "id": "ft_9386908",
+      "title": "consultant informatique(e) architecte informatique technique informatique (F/H) (IT) / Freelance",
+      "company": "Non précisé",
+      "location": "33 - Gradignan",
+      "description": "? Nous recherchons un(e) Consultant(e) Architecte Technique Systèmes & Plateforme F/H afin d'accompagner nos clients\n\nVous interviendrez afin de :\n\nConcevoir, faire évoluer et optimiser des...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9386908",
+      "source": "france_travail",
+      "date_posted": "2026-12-01",
+      "contract_type": "CDI",
+      "salary": "",
+      "score": 43,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 1,
+        "matched_skills": [
           "système"
         ],
         "sector": 10,
@@ -1311,6 +1382,50 @@
         "matched_skills": [
           "réseau"
         ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 10
+      }
+    },
+    {
+      "id": "ft_217BMDZ",
+      "title": "Responsable Middle-Office Société de Gestion et Systèmes (H/F)",
+      "company": "ALIENORCAPITAL",
+      "location": "33 - BORDEAUX",
+      "description": "Vous assurez la fiabilité des opérations et des données en gestion collective et sous mandat :\n-\nSuivre les ordres, rapprocher les positions et les espèces, contrôler les valorisations et résoudre...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BMDZ",
+      "source": "france_travail",
+      "date_posted": "2026-11-30",
+      "contract_type": "CDI",
+      "salary": "",
+      "score": 43,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 1,
+        "matched_skills": [
+          "système"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 10
+      }
+    },
+    {
+      "id": "ft_9356695",
+      "title": "Administrateur Exploitation Technique H/F",
+      "company": "Docaposte",
+      "location": "33 - Canéjan",
+      "description": "POSTE : Administrateur Exploitation Technique H/F\nDESCRIPTION : Description de la mission  \nVotre rôle :  \nAu sein de Docaposte Santé, vous contribuez à la qualité de service et à la continuité des...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9356695",
+      "source": "france_travail",
+      "date_posted": "2026-12-01",
+      "contract_type": "CDI",
+      "salary": "",
+      "score": 42,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
         "sector": 10,
         "recency": 5,
         "contract": 10
@@ -1429,7 +1544,7 @@
       "description": "Nous recrutons 1 Technicien/ne courant faible, afin de répondre à d'importantes opportunités de développement sur la région Nouvelle Aquitaine.\n\nPrincipales missions : \n- Analyser les besoins des...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/215TXTJ",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 42,
@@ -1485,29 +1600,6 @@
       }
     },
     {
-      "id": "li_4477820479",
-      "title": "Technicien Maintenance Aéronautique / AMOA Système de Gestion de Maintenance H/F",
-      "company": "Sonovision - Ortec Group",
-      "location": "Mérignac",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-maintenance-a%C3%A9ronautique-amoa-syst%C3%A8me-de-gestion-de-maintenance-h-f-at-sonovision-ortec-group-4477820479",
-      "source": "linkedin",
-      "date_posted": "2026-11-22",
-      "contract_type": "",
-      "salary": "",
-      "score": 39,
-      "score_breakdown": {
-        "title": 23,
-        "skills": 1,
-        "matched_skills": [
-          "système"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
       "id": "ft_6541940",
       "title": "Administrateur / Administratrice réseau informatique (H/F)",
       "company": "CATAMANIA",
@@ -1515,7 +1607,7 @@
       "description": "Dans le cadre du renforcement de l'équipe des Administrateurs Système et réseaux composé actuellement de 5 personnes, vos missions seront de : \n\nInstaller et administrer les serveurs et systèmes...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/6541940",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "Profession",
       "salary": "",
       "score": 34,
@@ -1532,26 +1624,27 @@
       }
     },
     {
-      "id": "ft_8948628",
-      "title": "Administrateur Réseau & Audiovisuel N1 - N2 sur Pau H/F",
-      "company": "ConsortGroup",
-      "location": "33 - Bordeaux",
-      "description": "POSTE : Administrateur Réseau & Audiovisuel N1 - N2 sur Pau H/F\nDESCRIPTION : \nChaque moment compte. Surtout ceux que vous vivez à fond. Bienvenue chez Consort Group.\n \nConsort Group, accompagne...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8948628",
-      "source": "france_travail",
-      "date_posted": "2026-11-18",
-      "contract_type": "CDI",
+      "id": "li_4493735867",
+      "title": "Ingénieur réseau et systèmes/Ingénieure réseau et systèmes",
+      "company": "Heliaq",
+      "location": "Le Haillan",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-r%C3%A9seau-et-syst%C3%A8mes-ing%C3%A9nieure-r%C3%A9seau-et-syst%C3%A8mes-at-heliaq-4493735867",
+      "source": "linkedin",
+      "date_posted": "2026-11-23",
+      "contract_type": "",
       "salary": "",
-      "score": 33,
+      "score": 34,
       "score_breakdown": {
         "title": 17,
-        "skills": 1,
+        "skills": 2,
         "matched_skills": [
-          "réseau"
+          "réseau",
+          "système"
         ],
-        "sector": 0,
+        "sector": 10,
         "recency": 5,
-        "contract": 10
+        "contract": 0
       }
     },
     {
@@ -1562,7 +1655,7 @@
       "description": "APPIMAN, cabinet de recrutement spécialisé dans l'industrie aéronautique et dans le secteur tertiaire, recrute pour un de ses clients leader sur son marché un(e) TECHNICIEN ESSAIS SOL.  \n\nDirectement...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/8124271",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "Intérim",
       "salary": "",
       "score": 32,
@@ -1667,7 +1760,7 @@
       "description": "POSTE : Consultant Support Applicatif N2 ERP H/F\nDESCRIPTION : \nAu sein de l'équipe Support d'un ERP Commerce dédié aux centrales d'achat d'un grand groupe de distribution, nous recherchons un...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/8441892",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 32,
@@ -1858,7 +1951,7 @@
       "description": "Au sein de la Direction Générale du Système d'Information, responsable de l'informatique société, vous intégrerez l'équipe en charge des activités techniques transverses (administration,...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7786814",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 26,
@@ -2013,7 +2106,7 @@
       "description": "POSTE : Ingénieur Sysops H/F\nDESCRIPTION : \nNous recherchons un(e) Ingénieur(e) SysOps passionné(e) pour rejoindre l'équipe de l'un de nos clients. Vous serez le garant de l'exploitation et du bon...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/8283664",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 25,
@@ -2034,7 +2127,7 @@
       "description": "POSTE : Ingénieur Sysops H/F\nDESCRIPTION : **Description de poste**  \n  \n- Intégration et MCO (Maintien en Condition Opérationnelle) des applications / infrastructures  \n  \n- Validation et mise en...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7265673",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 25,
@@ -2076,7 +2169,7 @@
       "description": "POSTE : Gestionnaire de Configuration Java - Maven - Git H/F\nDESCRIPTION : \nEn tant que Gestionnaire de configuration Java/Maven/Git, vous interviendrez sur la gestion, la structuration et la...",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/7411307",
       "source": "france_travail",
-      "date_posted": "2026-10-31",
+      "date_posted": "2026-11-02",
       "contract_type": "CDI",
       "salary": "",
       "score": 25,
@@ -2111,35 +2204,37 @@
       }
     },
     {
-      "id": "ft_9136039",
-      "title": "Support Utilisateurs Plateforme AFINEO H/F - Freelance",
-      "company": "Collective.work",
-      "location": "33 - Bordeaux",
-      "description": "Vous intégrerez une mission de support utilisateur dédiée à la plateforme AFINEO, couvrant les solutions PIM, MDM, DAM et IA. Vous serez le point de contact privilégié des utilisateurs et...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9136039",
-      "source": "france_travail",
-      "date_posted": "2026-11-24",
-      "contract_type": "Profession",
+      "id": "li_4476356211",
+      "title": "Administrateur SysOps & Réseau (H/F)",
+      "company": "Thales",
+      "location": "Mérignac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/administrateur-sysops-r%C3%A9seau-h-f-at-thales-4476356211",
+      "source": "linkedin",
+      "date_posted": "2026-11-19",
+      "contract_type": "",
       "salary": "",
-      "score": 22,
+      "score": 23,
       "score_breakdown": {
         "title": 17,
-        "skills": 0,
-        "matched_skills": [],
+        "skills": 1,
+        "matched_skills": [
+          "réseau"
+        ],
         "sector": 0,
         "recency": 5,
         "contract": 0
       }
     },
     {
-      "id": "li_4448176145",
-      "title": "Consultant support (H/F)",
-      "company": "Baryton",
-      "location": "Montpouillan",
+      "id": "li_4478527680",
+      "title": "Technicien déploiement solutions d’impression H/F",
+      "company": "Groupe LBS",
+      "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/consultant-support-h-f-at-baryton-4448176145",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-d%C3%A9ploiement-solutions-d%E2%80%99impression-h-f-at-groupe-lbs-4478527680",
       "source": "linkedin",
-      "date_posted": "2026-08-03",
+      "date_posted": "2026-10-12",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -2153,14 +2248,14 @@
       }
     },
     {
-      "id": "li_4487453683",
-      "title": "Chargé de Support Clients (H/F) - Bordeaux",
-      "company": "HELPLINE",
-      "location": "Bordeaux",
+      "id": "li_4495323126",
+      "title": "Consultant Support Jira Confirmé (h/f)",
+      "company": "Percall Group",
+      "location": "Saint-Médard-en-Jalles",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-support-clients-h-f-bordeaux-at-helpline-4487453683",
+      "url": "https://fr.linkedin.com/jobs/view/consultant-support-jira-confirm%C3%A9-h-f-at-percall-group-4495323126",
       "source": "linkedin",
-      "date_posted": "2026-11-10",
+      "date_posted": "2026-11-27",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -2182,48 +2277,6 @@
       "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-support-et-d%C3%A9ploiement-des-ateliers-d%E2%80%99ing%C3%A9nierie-f-h-at-thales-4487034369",
       "source": "linkedin",
       "date_posted": "2026-11-25",
-      "contract_type": "",
-      "salary": "",
-      "score": 22,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4443793862",
-      "title": "Technical Support Engineer",
-      "company": "STERIS",
-      "location": "Gironde",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technical-support-engineer-at-steris-4443793862",
-      "source": "linkedin",
-      "date_posted": "2026-11-29",
-      "contract_type": "",
-      "salary": "",
-      "score": 22,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4491826597",
-      "title": "Chargé de Support Client - ''Field Service Engineer''   (h/f)",
-      "company": "Amplitude Laser",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-support-client-field-service-engineer-h-f-at-amplitude-laser-4491826597",
-      "source": "linkedin",
-      "date_posted": "2026-11-18",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -2323,98 +2376,35 @@
       }
     },
     {
-      "id": "ft_216NMXF",
-      "title": "Électricien (H/F)",
-      "company": "PARTNAIRE",
-      "location": "33 - Pessac",
-      "description": "L'agence Partnaire Bordeaux BTP recrute un Électricien (F/H) pour le compte de l'un de ses clients : un grand groupe international, leader incontournable dans les secteurs des infrastructures, de la...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216NMXF",
-      "source": "france_travail",
-      "date_posted": "2026-11-18",
-      "contract_type": "Intérim",
+      "id": "li_4462174380",
+      "title": "INGENIEUR DE PRODUCTION IT H/F",
+      "company": "Inetum",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ingenieur-de-production-it-h-f-at-inetum-4462174380",
+      "source": "linkedin",
+      "date_posted": "2026-11-26",
+      "contract_type": "",
       "salary": "",
       "score": 15,
       "score_breakdown": {
         "title": 0,
         "skills": 0,
         "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 10
-      }
-    },
-    {
-      "id": "li_4482044955",
-      "title": "Consultant fonctionnel - logiciels de gestion F/H",
-      "company": "Groupe CAP INFO",
-      "location": "Artigues-près-Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/consultant-fonctionnel-logiciels-de-gestion-f-h-at-groupe-cap-info-4482044955",
-      "source": "linkedin",
-      "date_posted": "2026-11-17",
-      "contract_type": "",
-      "salary": "",
-      "score": 5,
-      "score_breakdown": {
-        "title": 0,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
+        "sector": 10,
         "recency": 5,
         "contract": 0
       }
     },
     {
-      "id": "li_4489549512",
-      "title": "Expert ERP QAD H/F",
-      "company": "Ingeliance",
-      "location": "Saint-Médard-en-Jalles",
+      "id": "li_4488918639",
+      "title": "Consultant(e) en solutions de gestion SAGE 100 - CDI (H/F)",
+      "company": "L'Usine Nouvelle",
+      "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/expert-erp-qad-h-f-at-ingeliance-4489549512",
+      "url": "https://fr.linkedin.com/jobs/view/consultant-e-en-solutions-de-gestion-sage-100-cdi-h-f-at-l-usine-nouvelle-4488918639",
       "source": "linkedin",
       "date_posted": "2026-11-13",
-      "contract_type": "",
-      "salary": "",
-      "score": 5,
-      "score_breakdown": {
-        "title": 0,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4494650448",
-      "title": "Gestionnaire d'application métier",
-      "company": "LOOM CONSULTING",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/gestionnaire-d-application-m%C3%A9tier-at-loom-consulting-4494650448",
-      "source": "linkedin",
-      "date_posted": "2026-11-25",
-      "contract_type": "",
-      "salary": "",
-      "score": 5,
-      "score_breakdown": {
-        "title": 0,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4483730053",
-      "title": "STAGIAIRE - 2 Ingénieurs Delivery imagerie H/F",
-      "company": "Orange Business",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/stagiaire-2-ing%C3%A9nieurs-delivery-imagerie-h-f-at-orange-business-4483730053",
-      "source": "linkedin",
-      "date_posted": "2026-11-25",
       "contract_type": "",
       "salary": "",
       "score": 5,
@@ -2429,9 +2419,9 @@
     }
   ],
   "stats": {
-    "total": 111,
+    "total": 110,
     "sources": {
-      "france_travail": 92,
+      "france_travail": 91,
       "linkedin": 19
     }
   }
