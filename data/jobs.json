@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T23:44:17.980798+00:00",
+  "last_updated": "2026-12-17T12:18:55.799538+00:00",
   "jobs": [
     {
       "id": "li_4482944610",
@@ -10,6 +10,27 @@
       "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-maintenance-confirm%C3%A9-e-a%C3%A9ronautique-sli-asl-h-f-at-lgm-4482944610",
       "source": "linkedin",
       "date_posted": "2026-12-07",
+      "contract_type": "",
+      "salary": "",
+      "score": 55,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4495094594",
+      "title": "Ingénieur aéronautique – Maintenance et analyse du soutien logistique (F/H)",
+      "company": "LGM",
+      "location": "Mérignac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-a%C3%A9ronautique-%E2%80%93-maintenance-et-analyse-du-soutien-logistique-f-h-at-lgm-4495094594",
+      "source": "linkedin",
+      "date_posted": "2026-11-27",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -47,22 +68,173 @@
       }
     },
     {
-      "id": "li_4461709906",
-      "title": "Technicien de maintenance industrielle (H/F)",
-      "company": "LIMAGRAIN",
-      "location": "Pithiviers",
+      "id": "li_4496274534",
+      "title": "Ingénieur Méthode Maintenance GMAO - Aérospatial",
+      "company": "CTS Consulting & Technical Support",
+      "location": "Eysines",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-de-maintenance-industrielle-h-f-at-limagrain-4461709906",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-m%C3%A9thode-maintenance-gmao-a%C3%A9rospatial-at-cts-consulting-technical-support-4496274534",
       "source": "linkedin",
-      "date_posted": "2026-09-02",
+      "date_posted": "2026-12-01",
       "contract_type": "",
       "salary": "",
-      "score": 32,
+      "score": 46,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 1,
+        "matched_skills": [
+          "GMAO"
+        ],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4370509362",
+      "title": "Ingénieur Qualité Production, Industrialisation et Fournisseur H/F",
+      "company": "Scalian",
+      "location": "Le Haillan",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qualit%C3%A9-production-industrialisation-et-fournisseur-h-f-at-scalian-4370509362",
+      "source": "linkedin",
+      "date_posted": "2026-12-11",
+      "contract_type": "",
+      "salary": "",
+      "score": 45,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4502311071",
+      "title": "Ingénieur de Production / DevOps – Azure & Kubernetes (H/F)",
+      "company": "eXalt",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-de-production-devops-%E2%80%93-azure-kubernetes-h-f-at-exalt-4502311071",
+      "source": "linkedin",
+      "date_posted": "2026-12-16",
+      "contract_type": "",
+      "salary": "",
+      "score": 45,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4494430486",
+      "title": "Technicien méthodes H/F",
+      "company": "VINCI",
+      "location": "Eysines",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-m%C3%A9thodes-h-f-at-vinci-4494430486",
+      "source": "linkedin",
+      "date_posted": "2026-11-24",
+      "contract_type": "",
+      "salary": "",
+      "score": 23,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 1,
+        "matched_skills": [
+          "méthodes"
+        ],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4494643814",
+      "title": "Responsable Maintenance Opérationnelle (H/F/X)",
+      "company": "Mondelēz International",
+      "location": "Cestas",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/responsable-maintenance-op%C3%A9rationnelle-h-f-x-at-mondel%C4%93z-international-4494643814",
+      "source": "linkedin",
+      "date_posted": "2026-11-25",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
       "score_breakdown": {
         "title": 17,
         "skills": 0,
         "matched_skills": [],
-        "sector": 10,
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4494220089",
+      "title": "TECHNICIEN(NE) METHODES MAINTENANCE H/F",
+      "company": "GROUPE ANDQO",
+      "location": "Blanquefort",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-ne-methodes-maintenance-h-f-at-groupe-andqo-4494220089",
+      "source": "linkedin",
+      "date_posted": "2026-11-27",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4480122504",
+      "title": "Ingenieure/Ingénieur Exploitation H/F",
+      "company": "ENGIE Solutions France",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ingenieure-ing%C3%A9nieur-exploitation-h-f-at-engie-solutions-france-4480122504",
+      "source": "linkedin",
+      "date_posted": "2026-11-27",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4499172049",
+      "title": "Ingénieure/Ingénieur Exploitation - (F/H)",
+      "company": "ENGIE",
+      "location": "Pessac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieure-ing%C3%A9nieur-exploitation-f-h-at-engie-4499172049",
+      "source": "linkedin",
+      "date_posted": "2026-12-11",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
         "recency": 5,
         "contract": 0
       }
@@ -173,14 +345,14 @@
       }
     },
     {
-      "id": "li_4442547235",
-      "title": "Ingénieur QE / Automaticien de tests",
-      "company": "All4Test US",
-      "location": "Bordeaux-en-Gâtinais",
+      "id": "li_4476515399",
+      "title": "Ingénieur safety systèmes avioniques - F/H",
+      "company": "Thales",
+      "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qe-automaticien-de-tests-at-all4test-us-4442547235",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-safety-syst%C3%A8mes-avioniques-f-h-at-thales-4476515399",
       "source": "linkedin",
-      "date_posted": "2026-07-19",
+      "date_posted": "2026-12-11",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -194,14 +366,14 @@
       }
     },
     {
-      "id": "li_4501989519",
-      "title": "Ingénieur Software (H/F)",
-      "company": "Pôle industrie - Réseau DEF",
-      "location": "Dadonville",
+      "id": "li_4499026025",
+      "title": "CDI - Ingénieure/Ingénieur DevOps et Infrastructures Conteneurisées",
+      "company": "ArianeGroup",
+      "location": "Le Haillan",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-software-h-f-at-p%C3%B4le-industrie-r%C3%A9seau-def-4501989519",
+      "url": "https://fr.linkedin.com/jobs/view/cdi-ing%C3%A9nieure-ing%C3%A9nieur-devops-et-infrastructures-conteneuris%C3%A9es-at-arianegroup-4499026025",
       "source": "linkedin",
-      "date_posted": "2026-12-14",
+      "date_posted": "2026-12-08",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -215,14 +387,14 @@
       }
     },
     {
-      "id": "li_4176504112",
-      "title": "Chef de Chantier Maintenance nucléaire Dampierre",
-      "company": "Ortec Group",
-      "location": "Dampierre-en-Burly",
+      "id": "li_4500833382",
+      "title": "Ingénieur Plateforme",
+      "company": "Tessi",
+      "location": "Le Haillan",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/chef-de-chantier-maintenance-nucl%C3%A9aire-dampierre-at-ortec-group-4176504112",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-plateforme-at-tessi-4500833382",
       "source": "linkedin",
-      "date_posted": "2026-12-15",
+      "date_posted": "2026-12-10",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -236,14 +408,14 @@
       }
     },
     {
-      "id": "li_4475396320",
-      "title": "Ingénieur qualité clients",
-      "company": "Faurecia",
-      "location": "Nogent-sur-Vernisson",
+      "id": "li_4497651753",
+      "title": "Ingénieur SysOps - 33",
+      "company": "Proxiel",
+      "location": "Bordeaux et périphérie",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qualit%C3%A9-clients-at-faurecia-4475396320",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-sysops-33-at-proxiel-4497651753",
       "source": "linkedin",
-      "date_posted": "2026-10-06",
+      "date_posted": "2026-12-17",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -257,19 +429,40 @@
       }
     },
     {
-      "id": "li_4447362002",
-      "title": "Chargé d'affaires en Génie civil (F/H)",
-      "company": "Gérard Perrier Industrie",
-      "location": "Dampierre-en-Burly",
+      "id": "li_4493406790",
+      "title": "Ingénieur électronique (profil senior) H/F reconnu travailleur handicapé",
+      "company": "kliff par randstad",
+      "location": "Cestas",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-d-affaires-en-g%C3%A9nie-civil-f-h-at-g%C3%A9rard-perrier-industrie-4447362002",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-%C3%A9lectronique-profil-senior-h-f-reconnu-travailleur-handicap%C3%A9-at-kliff-par-randstad-4493406790",
       "source": "linkedin",
-      "date_posted": "2026-08-05",
+      "date_posted": "2026-11-25",
       "contract_type": "",
       "salary": "",
-      "score": 16,
+      "score": 22,
       "score_breakdown": {
-        "title": 11,
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4484699768",
+      "title": "TECHNICIEN METHODES F/H",
+      "company": "Eiffage Énergie Systèmes",
+      "location": "Artigues-près-Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-methodes-f-h-at-eiffage-%C3%A9nergie-syst%C3%A8mes-4484699768",
+      "source": "linkedin",
+      "date_posted": "2026-12-16",
+      "contract_type": "",
+      "salary": "",
+      "score": 5,
+      "score_breakdown": {
+        "title": 0,
         "skills": 0,
         "matched_skills": [],
         "sector": 0,
@@ -320,14 +513,14 @@
       }
     },
     {
-      "id": "li_4487861617",
-      "title": "Chef d'Equipe secteur Manutention F/H",
-      "company": "NUVIA",
-      "location": "Dampierre-en-Burly",
+      "id": "li_4500391586",
+      "title": "Expert Analyste défaillance F/H - 122026/ST/LFY",
+      "company": "SERMA Technologies",
+      "location": "Pessac",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/chef-d-equipe-secteur-manutention-f-h-at-nuvia-4487861617",
+      "url": "https://fr.linkedin.com/jobs/view/expert-analyste-d%C3%A9faillance-f-h-122026-st-lfy-at-serma-technologies-4500391586",
       "source": "linkedin",
-      "date_posted": "2026-11-11",
+      "date_posted": "2026-12-15",
       "contract_type": "",
       "salary": "",
       "score": 5,
@@ -341,14 +534,14 @@
       }
     },
     {
-      "id": "li_4492397387",
-      "title": "Responsable de site - Montargis (45) H/F",
-      "company": "Dalkia",
-      "location": "Montargis",
+      "id": "li_4497626560",
+      "title": "Capgemini Engineering_INGENIEUR/INGENIEURE IVVQ électronique et radionavigation",
+      "company": "Capgemini Engineering",
+      "location": "Mérignac",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/responsable-de-site-montargis-45-h-f-at-dalkia-4492397387",
+      "url": "https://fr.linkedin.com/jobs/view/capgemini-engineering-ingenieur-ingenieure-ivvq-%C3%A9lectronique-et-radionavigation-at-capgemini-engineering-4497626560",
       "source": "linkedin",
-      "date_posted": "2026-11-23",
+      "date_posted": "2026-12-02",
       "contract_type": "",
       "salary": "",
       "score": 5,
@@ -362,12 +555,12 @@
       }
     },
     {
-      "id": "li_4501493434",
-      "title": "Responsable Chef d'équipe Assemblage",
-      "company": "Groupe Partnaire",
-      "location": "Bellegarde",
+      "id": "li_4493793490",
+      "title": "DevOps Engineer expérimenté / sénior (H/F)",
+      "company": "eXalt",
+      "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/responsable-chef-d-%C3%A9quipe-assemblage-at-groupe-partnaire-4501493434",
+      "url": "https://fr.linkedin.com/jobs/view/devops-engineer-exp%C3%A9riment%C3%A9-s%C3%A9nior-h-f-at-exalt-4493793490",
       "source": "linkedin",
       "date_posted": "2026-12-15",
       "contract_type": "",
@@ -384,9 +577,9 @@
     }
   ],
   "stats": {
-    "total": 18,
+    "total": 27,
     "sources": {
-      "linkedin": 18
+      "linkedin": 27
     }
   }
 }
