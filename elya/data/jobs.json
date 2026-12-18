@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T13:13:25.026484+00:00",
+  "last_updated": "2026-12-18T22:19:48.815666+00:00",
   "jobs": [
     {
       "id": "ft_215VHHP",
@@ -809,6 +809,48 @@
       }
     },
     {
+      "id": "ft_9911688",
+      "title": "Technicien(ne) Support et Exploitation IT de Proximité (H/F)",
+      "company": "Non précisé",
+      "location": "33 - Bordeaux",
+      "description": "À propos du poste\nSanté Verte est une entreprise spécialisée dans les compléments alimentaires, qui place l'humain, la qualité et l'engagement au cœur de son activité. Dans un environnement en...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9911688",
+      "source": "france_travail",
+      "date_posted": "2026-12-18",
+      "contract_type": "CDI",
+      "salary": "",
+      "score": 65,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 10
+      }
+    },
+    {
+      "id": "ft_9907491",
+      "title": "Technicien support (H/F)",
+      "company": "asap.work",
+      "location": "33 - Bordeaux",
+      "description": "Nous recherchons un Technicien support (H/F) sur Bordeaux. Tu assureras des interventions en mobilité sur le terrain, seul ou en équipe, pour installer, dépanner et maintenir le matériel...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9907491",
+      "source": "france_travail",
+      "date_posted": "2026-12-18",
+      "contract_type": "Intérim",
+      "salary": "",
+      "score": 65,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 10
+      }
+    },
+    {
       "id": "ft_9862244",
       "title": "Technicien Support Niveau 2 H/F",
       "company": "LynxRH",
@@ -933,30 +975,6 @@
         "skills": 2,
         "matched_skills": [
           "Linux",
-          "système"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4487804453",
-      "title": "Administrateur Systèmes et Réseaux (F/H)",
-      "company": "Groupe SELI LOGIFI",
-      "location": "Saint-André-de-Cubzac",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/administrateur-syst%C3%A8mes-et-r%C3%A9seaux-f-h-at-groupe-seli-logifi-4487804453",
-      "source": "linkedin",
-      "date_posted": "2026-12-09",
-      "contract_type": "",
-      "salary": "",
-      "score": 57,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 2,
-        "matched_skills": [
-          "réseau",
           "système"
         ],
         "sector": 10,
@@ -1122,35 +1140,14 @@
       }
     },
     {
-      "id": "li_4493658605",
-      "title": "Technicien Informatique Expérimenté H/F",
-      "company": "DACHSER",
-      "location": "Bruges",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-informatique-exp%C3%A9riment%C3%A9-h-f-at-dachser-4493658605",
-      "source": "linkedin",
-      "date_posted": "2026-11-23",
-      "contract_type": "",
-      "salary": "",
-      "score": 55,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4502686773",
+      "id": "li_4504121183",
       "title": "TECHNICEN SUPPORT INFORMATIQUE (H/F)",
       "company": "SOLUTEC",
       "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicen-support-informatique-h-f-at-solutec-4502686773",
+      "url": "https://fr.linkedin.com/jobs/view/technicen-support-informatique-h-f-at-solutec-4504121183",
       "source": "linkedin",
-      "date_posted": "2026-12-15",
+      "date_posted": "2026-12-18",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1206,14 +1203,14 @@
       }
     },
     {
-      "id": "li_4502433145",
-      "title": "Technicien support informatique N1/N2 - F/H",
-      "company": "agap2IT France",
-      "location": "Bordeaux et périphérie",
+      "id": "li_4502936493",
+      "title": "Technicien(ne) Support & Exploitation IT de Proximité (H/F)",
+      "company": "Santé Verte Laboratoires",
+      "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-support-informatique-n1-n2-f-h-at-agap2it-france-4502433145",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-ne-support-exploitation-it-de-proximit%C3%A9-h-f-at-sant%C3%A9-verte-laboratoires-4502936493",
       "source": "linkedin",
-      "date_posted": "2026-12-17",
+      "date_posted": "2026-12-18",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1227,14 +1224,14 @@
       }
     },
     {
-      "id": "li_4499867977",
-      "title": "Technicien support IT  H/F",
-      "company": "Manaero",
-      "location": "Mérignac",
+      "id": "li_4502433145",
+      "title": "Technicien support informatique N1/N2 - F/H",
+      "company": "agap2IT France",
+      "location": "Bordeaux et périphérie",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-support-it-h-f-at-manaero-4499867977",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-support-informatique-n1-n2-f-h-at-agap2it-france-4502433145",
       "source": "linkedin",
-      "date_posted": "2026-12-08",
+      "date_posted": "2026-12-17",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1513,27 +1510,6 @@
       }
     },
     {
-      "id": "ft_9602543",
-      "title": "Ingénieur support applicatif H/F",
-      "company": "AKKODIS",
-      "location": "33 - Bordeaux",
-      "description": "La ligne de service Consulting & Solutions d'Akkodis France renforce ses équipes en région Nouvelle-Aquitaine et recrute un Ingénieur support applicatif H/F en CDI à Bordeaux. Ce poste vous...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9602543",
-      "source": "france_travail",
-      "date_posted": "2026-12-08",
-      "contract_type": "CDI",
-      "salary": "",
-      "score": 42,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 10,
-        "recency": 5,
-        "contract": 10
-      }
-    },
-    {
       "id": "ft_8696026",
       "title": "Administrateur Systemes Informatique Industrielle H/F",
       "company": "SmartForum",
@@ -1684,30 +1660,6 @@
       }
     },
     {
-      "id": "li_4497409258",
-      "title": "Ingénieur(e) Systèmes et Réseau - H/F",
-      "company": "agap2IT France",
-      "location": "Bordeaux et périphérie",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-syst%C3%A8mes-et-r%C3%A9seau-h-f-at-agap2it-france-4497409258",
-      "source": "linkedin",
-      "date_posted": "2026-12-08",
-      "contract_type": "",
-      "salary": "",
-      "score": 34,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 2,
-        "matched_skills": [
-          "réseau",
-          "système"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
       "id": "ft_9686806",
       "title": "Ingénieur observabilité réseau DataCenter - Bordeaux - Freelance (H/F)",
       "company": "Collective.work",
@@ -1777,15 +1729,15 @@
       }
     },
     {
-      "id": "li_4474475433",
-      "title": "Expert Réseaux H/F",
-      "company": "Atos",
-      "location": "Pessac",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/expert-r%C3%A9seaux-h-f-at-atos-4474475433",
-      "source": "linkedin",
-      "date_posted": "2026-12-11",
-      "contract_type": "",
+      "id": "ft_9907827",
+      "title": "TECHNICIEN BUREAU D'ETUDES RESEAUX H/F (H/F)",
+      "company": "asap.work",
+      "location": "33 - Bordeaux",
+      "description": "Tu seras chargé(e) de réaliser des études techniques pour les travaux sur le réseau électrique, de la conception des plans à la préparation des dossiers pour les chantiers, tout en garantissant la...",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9907827",
+      "source": "france_travail",
+      "date_posted": "2026-12-18",
+      "contract_type": "Intérim",
       "salary": "",
       "score": 33,
       "score_breakdown": {
@@ -1794,9 +1746,9 @@
         "matched_skills": [
           "réseau"
         ],
-        "sector": 10,
+        "sector": 0,
         "recency": 5,
-        "contract": 0
+        "contract": 10
       }
     },
     {
@@ -1846,14 +1798,14 @@
       }
     },
     {
-      "id": "li_4442286434",
+      "id": "li_4502958015",
       "title": "Ingénieur systèmes et sécurité F/H",
       "company": "Keolis Bordeaux Métropole Mobilités",
       "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-syst%C3%A8mes-et-s%C3%A9curit%C3%A9-f-h-at-keolis-bordeaux-m%C3%A9tropole-mobilit%C3%A9s-4442286434",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-syst%C3%A8mes-et-s%C3%A9curit%C3%A9-f-h-at-keolis-bordeaux-m%C3%A9tropole-mobilit%C3%A9s-4502958015",
       "source": "linkedin",
-      "date_posted": "2026-07-21",
+      "date_posted": "2026-12-18",
       "contract_type": "",
       "salary": "",
       "score": 33,
@@ -1974,27 +1926,6 @@
       }
     },
     {
-      "id": "ft_216QYMF",
-      "title": "TECHNICIEN GEOMETRE DETECTION DE RESEAU (H/F)",
-      "company": "ABADIE",
-      "location": "33 - EYSINES",
-      "description": "Cabinet de géomètre expert, implanté sur la région Bordelaise depuis plus de 35 ans, nous recherchons un(e) technicien/technicienne géomètre, prêt(e) à s'investir et évoluer dans une entreprise...",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QYMF",
-      "source": "france_travail",
-      "date_posted": "2026-11-20",
-      "contract_type": "CDI",
-      "salary": "",
-      "score": 32,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 10
-      }
-    },
-    {
       "id": "ft_217RRJS",
       "title": "Technicien des installations télécoms (F/H) - CDI - BORDEAUX",
       "company": "SNCFRESEAU",
@@ -2055,27 +1986,6 @@
         "sector": 0,
         "recency": 5,
         "contract": 10
-      }
-    },
-    {
-      "id": "li_4494114364",
-      "title": "Technicien d'exploitation en datacenter F/H",
-      "company": "Commissariat au Numérique de Défense - CND",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-d-exploitation-en-datacenter-f-h-at-commissariat-au-num%C3%A9rique-de-d%C3%A9fense-cnd-4494114364",
-      "source": "linkedin",
-      "date_posted": "2026-11-24",
-      "contract_type": "",
-      "salary": "",
-      "score": 32,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
       }
     },
     {
@@ -2425,48 +2335,6 @@
       }
     },
     {
-      "id": "li_4500369693",
-      "title": "Technicien des installations télécoms (F/H) - CDI - BORDEAUX",
-      "company": "SNCF Réseau",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-des-installations-t%C3%A9l%C3%A9coms-f-h-cdi-bordeaux-at-sncf-r%C3%A9seau-4500369693",
-      "source": "linkedin",
-      "date_posted": "2026-12-17",
-      "contract_type": "",
-      "salary": "",
-      "score": 22,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4503996314",
-      "title": "Administrateur Infrastructure SI",
-      "company": "Approach People Recruitment",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/administrateur-infrastructure-si-at-approach-people-recruitment-4503996314",
-      "source": "linkedin",
-      "date_posted": "2026-12-18",
-      "contract_type": "",
-      "salary": "",
-      "score": 22,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
       "id": "li_4502209399",
       "title": "Chargé de support WMS & TMS F/H",
       "company": "Le Roy Logistique",
@@ -2614,6 +2482,27 @@
       }
     },
     {
+      "id": "li_4503996314",
+      "title": "Administrateur Infrastructure SI",
+      "company": "Approach People Recruitment",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/administrateur-infrastructure-si-at-approach-people-recruitment-4503996314",
+      "source": "linkedin",
+      "date_posted": "2026-12-18",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
       "id": "ft_9142310",
       "title": "Ingénieur Radiofréquence (H/F) - Mission en Conseil en Ingénierie - Secteur Spatial",
       "company": "Non précisé",
@@ -2740,27 +2629,6 @@
       }
     },
     {
-      "id": "li_4501336157",
-      "title": "INGENIEUR SYSTEMES & RESEAUX (H/F)",
-      "company": "SOLUTEC",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ingenieur-systemes-reseaux-h-f-at-solutec-4501336157",
-      "source": "linkedin",
-      "date_posted": "2026-12-11",
-      "contract_type": "",
-      "salary": "",
-      "score": 5,
-      "score_breakdown": {
-        "title": 0,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
       "id": "li_4494650448",
       "title": "Gestionnaire d'application métier",
       "company": "LOOM CONSULTING",
@@ -2852,7 +2720,7 @@
       "description": "",
       "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-secops-h-f-at-atos-4428299378",
       "source": "linkedin",
-      "date_posted": "2026-12-01",
+      "date_posted": "2026-12-18",
       "contract_type": "",
       "salary": "",
       "score": 5,
@@ -2909,10 +2777,10 @@
     }
   ],
   "stats": {
-    "total": 133,
+    "total": 127,
     "sources": {
-      "france_travail": 89,
-      "linkedin": 44
+      "france_travail": 90,
+      "linkedin": 37
     }
   }
 }
