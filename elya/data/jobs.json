@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:40:49.638624+00:00",
+  "last_updated": "2026-12-19T21:37:07.458407+00:00",
   "jobs": [
     {
       "id": "ft_215VHHP",
@@ -1057,29 +1057,6 @@
       }
     },
     {
-      "id": "li_4464881281",
-      "title": "Administrateur systèmes informatique industrielle (F/H)",
-      "company": "Roxel",
-      "location": "Saint-Médard-en-Jalles",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/administrateur-syst%C3%A8mes-informatique-industrielle-f-h-at-roxel-4464881281",
-      "source": "linkedin",
-      "date_posted": "2026-09-11",
-      "contract_type": "",
-      "salary": "",
-      "score": 56,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 1,
-        "matched_skills": [
-          "système"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
       "id": "li_4494647010",
       "title": "Technicienne/Technicien exploitation réseau de chaleur (F/H)",
       "company": "ENGIE Solutions France",
@@ -1096,6 +1073,52 @@
         "skills": 1,
         "matched_skills": [
           "réseau"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4503960960",
+      "title": "Technicien Géomètre-Topographe & Détection de réseaux F/H",
+      "company": "Groupe ADRÉ",
+      "location": "Mérignac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-g%C3%A9om%C3%A8tre-topographe-d%C3%A9tection-de-r%C3%A9seaux-f-h-at-groupe-adr%C3%A9-4503960960",
+      "source": "linkedin",
+      "date_posted": "2026-12-18",
+      "contract_type": "",
+      "salary": "",
+      "score": 56,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 1,
+        "matched_skills": [
+          "réseau"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4498610330",
+      "title": "Technicien Maintenance en Systèmes de Sécurité Incendie (SSI) et Sûreté 33 h/f",
+      "company": "Siemens",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-maintenance-en-syst%C3%A8mes-de-s%C3%A9curit%C3%A9-incendie-ssi-et-s%C3%BBret%C3%A9-33-h-f-at-siemens-4498610330",
+      "source": "linkedin",
+      "date_posted": "2026-12-07",
+      "contract_type": "",
+      "salary": "",
+      "score": 56,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 1,
+        "matched_skills": [
+          "système"
         ],
         "sector": 10,
         "recency": 5,
@@ -1189,14 +1212,14 @@
       }
     },
     {
-      "id": "li_4501340701",
-      "title": "Technicien support informatique H/F",
-      "company": "Colisée France",
+      "id": "li_4504121183",
+      "title": "TECHNICEN SUPPORT INFORMATIQUE (H/F)",
+      "company": "SOLUTEC",
       "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-support-informatique-h-f-at-colis%C3%A9e-france-4501340701",
+      "url": "https://fr.linkedin.com/jobs/view/technicen-support-informatique-h-f-at-solutec-4504121183",
       "source": "linkedin",
-      "date_posted": "2026-12-11",
+      "date_posted": "2026-12-18",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1210,14 +1233,35 @@
       }
     },
     {
-      "id": "li_4504121183",
-      "title": "TECHNICEN SUPPORT INFORMATIQUE (H/F)",
-      "company": "SOLUTEC",
+      "id": "li_4502444837",
+      "title": "Technicien support de proximité – Microsoft 365 (H/F)",
+      "company": "eXalt",
       "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicen-support-informatique-h-f-at-solutec-4504121183",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-support-de-proximit%C3%A9-%E2%80%93-microsoft-365-h-f-at-exalt-4502444837",
       "source": "linkedin",
-      "date_posted": "2026-12-18",
+      "date_posted": "2026-12-17",
+      "contract_type": "",
+      "salary": "",
+      "score": 55,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4501340701",
+      "title": "Technicien support informatique H/F",
+      "company": "Colisée France",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-support-informatique-h-f-at-colis%C3%A9e-france-4501340701",
+      "source": "linkedin",
+      "date_posted": "2026-12-11",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1252,33 +1296,12 @@
       }
     },
     {
-      "id": "li_4478528754",
-      "title": "Technicien informatique atelier H/F",
-      "company": "Groupe LBS",
-      "location": "Bordeaux",
+      "id": "li_4502433145",
+      "title": "Technicien support informatique N1/N2 - F/H",
+      "company": "agap2IT France",
+      "location": "Bordeaux et périphérie",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-informatique-atelier-h-f-at-groupe-lbs-4478528754",
-      "source": "linkedin",
-      "date_posted": "2026-10-12",
-      "contract_type": "",
-      "salary": "",
-      "score": 55,
-      "score_breakdown": {
-        "title": 40,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4502444837",
-      "title": "Technicien support de proximité – Microsoft 365 (H/F)",
-      "company": "eXalt",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-support-de-proximit%C3%A9-%E2%80%93-microsoft-365-h-f-at-exalt-4502444837",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-support-informatique-n1-n2-f-h-at-agap2it-france-4502433145",
       "source": "linkedin",
       "date_posted": "2026-12-17",
       "contract_type": "",
@@ -1315,14 +1338,35 @@
       }
     },
     {
-      "id": "li_4502433145",
-      "title": "Technicien support informatique N1/N2 - F/H",
-      "company": "agap2IT France",
-      "location": "Bordeaux et périphérie",
+      "id": "li_4501405604",
+      "title": "Responsable service support informatique CDI (F/H)",
+      "company": "Roxel",
+      "location": "Saint-Médard-en-Jalles",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/technicien-support-informatique-n1-n2-f-h-at-agap2it-france-4502433145",
+      "url": "https://fr.linkedin.com/jobs/view/responsable-service-support-informatique-cdi-f-h-at-roxel-4501405604",
       "source": "linkedin",
-      "date_posted": "2026-12-17",
+      "date_posted": "2026-12-15",
+      "contract_type": "",
+      "salary": "",
+      "score": 55,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4478528754",
+      "title": "Technicien informatique atelier H/F",
+      "company": "Groupe LBS",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-informatique-atelier-h-f-at-groupe-lbs-4478528754",
+      "source": "linkedin",
+      "date_posted": "2026-10-12",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -1381,6 +1425,27 @@
       }
     },
     {
+      "id": "li_4496324936",
+      "title": "Technicien support helpdesk (H/F)",
+      "company": "GUARANÍ",
+      "location": "Bordeaux et périphérie",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-support-helpdesk-h-f-at-guaran%C3%AD-4496324936",
+      "source": "linkedin",
+      "date_posted": "2026-12-11",
+      "contract_type": "",
+      "salary": "",
+      "score": 45,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
       "id": "li_4496050911",
       "title": "Technicien support utilisateurs H/F",
       "company": "Sabena technics",
@@ -1389,6 +1454,27 @@
       "url": "https://fr.linkedin.com/jobs/view/technicien-support-utilisateurs-h-f-at-sabena-technics-4496050911",
       "source": "linkedin",
       "date_posted": "2026-11-29",
+      "contract_type": "",
+      "salary": "",
+      "score": 45,
+      "score_breakdown": {
+        "title": 40,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4491741677",
+      "title": "Technicien(ne) Support Technique Client - Bordeaux",
+      "company": "Natus Medical Incorporated",
+      "location": "Bordeaux et périphérie",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-ne-support-technique-client-bordeaux-at-natus-medical-incorporated-4491741677",
+      "source": "linkedin",
+      "date_posted": "2026-11-24",
       "contract_type": "",
       "salary": "",
       "score": 45,
@@ -1756,6 +1842,29 @@
       }
     },
     {
+      "id": "li_4385456060",
+      "title": "Technicien système de sureté électronique (H/F)",
+      "company": "Snef",
+      "location": "Mérignac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-syst%C3%A8me-de-suret%C3%A9-%C3%A9lectronique-h-f-at-snef-4385456060",
+      "source": "linkedin",
+      "date_posted": "2026-03-19",
+      "contract_type": "",
+      "salary": "",
+      "score": 39,
+      "score_breakdown": {
+        "title": 23,
+        "skills": 1,
+        "matched_skills": [
+          "système"
+        ],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
       "id": "li_4497409258",
       "title": "Ingénieur(e) Systèmes et Réseau - H/F",
       "company": "agap2IT France",
@@ -1796,54 +1905,6 @@
         "skills": 2,
         "matched_skills": [
           "réseau",
-          "système"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4493735867",
-      "title": "Ingénieur réseau et systèmes/Ingénieure réseau et systèmes",
-      "company": "Heliaq",
-      "location": "Le Haillan",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-r%C3%A9seau-et-syst%C3%A8mes-ing%C3%A9nieure-r%C3%A9seau-et-syst%C3%A8mes-at-heliaq-4493735867",
-      "source": "linkedin",
-      "date_posted": "2026-11-23",
-      "contract_type": "",
-      "salary": "",
-      "score": 34,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 2,
-        "matched_skills": [
-          "réseau",
-          "système"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4497553018",
-      "title": "Ingénieur système Windows H/F",
-      "company": "CEA",
-      "location": "Le Barp",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-syst%C3%A8me-windows-h-f-at-cea-4497553018",
-      "source": "linkedin",
-      "date_posted": "2026-12-04",
-      "contract_type": "",
-      "salary": "",
-      "score": 34,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 2,
-        "matched_skills": [
-          "Windows",
           "système"
         ],
         "sector": 10,
@@ -2059,29 +2120,6 @@
       }
     },
     {
-      "id": "li_4474475433",
-      "title": "Expert Réseaux H/F",
-      "company": "Atos",
-      "location": "Pessac",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/expert-r%C3%A9seaux-h-f-at-atos-4474475433",
-      "source": "linkedin",
-      "date_posted": "2026-12-11",
-      "contract_type": "",
-      "salary": "",
-      "score": 33,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 1,
-        "matched_skills": [
-          "réseau"
-        ],
-        "sector": 10,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
       "id": "li_4502075493",
       "title": "Agent réseaux ITV H/F",
       "company": "Veolia",
@@ -2151,14 +2189,14 @@
       }
     },
     {
-      "id": "li_4442286434",
+      "id": "li_4502958015",
       "title": "Ingénieur systèmes et sécurité F/H",
       "company": "Keolis Bordeaux Métropole Mobilités",
       "location": "Bordeaux",
       "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-syst%C3%A8mes-et-s%C3%A9curit%C3%A9-f-h-at-keolis-bordeaux-m%C3%A9tropole-mobilit%C3%A9s-4442286434",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-syst%C3%A8mes-et-s%C3%A9curit%C3%A9-f-h-at-keolis-bordeaux-m%C3%A9tropole-mobilit%C3%A9s-4502958015",
       "source": "linkedin",
-      "date_posted": "2026-07-21",
+      "date_posted": "2026-12-18",
       "contract_type": "",
       "salary": "",
       "score": 33,
@@ -2363,6 +2401,27 @@
       }
     },
     {
+      "id": "li_4498717958",
+      "title": "Technicien de proximité Itinérant - Bordeaux - H/F",
+      "company": "TIBCO",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-de-proximit%C3%A9-itin%C3%A9rant-bordeaux-h-f-at-tibco-4498717958",
+      "source": "linkedin",
+      "date_posted": "2026-12-10",
+      "contract_type": "",
+      "salary": "",
+      "score": 32,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
       "id": "li_4503054395",
       "title": "Technicien installation et maintenance en sécurité électronique (H/F)",
       "company": "Safenet Systems",
@@ -2371,6 +2430,27 @@
       "url": "https://fr.linkedin.com/jobs/view/technicien-installation-et-maintenance-en-s%C3%A9curit%C3%A9-%C3%A9lectronique-h-f-at-safenet-systems-4503054395",
       "source": "linkedin",
       "date_posted": "2026-12-16",
+      "contract_type": "",
+      "salary": "",
+      "score": 32,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4497576882",
+      "title": "Technicien en Recherche de Fuites - St André de Cubzac H/F",
+      "company": "Sogedo",
+      "location": "Saint-André-de-Cubzac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-en-recherche-de-fuites-st-andr%C3%A9-de-cubzac-h-f-at-sogedo-4497576882",
+      "source": "linkedin",
+      "date_posted": "2026-12-04",
       "contract_type": "",
       "salary": "",
       "score": 32,
@@ -2755,6 +2835,153 @@
       }
     },
     {
+      "id": "li_4502209399",
+      "title": "Chargé de support WMS & TMS F/H",
+      "company": "Le Roy Logistique",
+      "location": "Bassens",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-support-wms-tms-f-h-at-le-roy-logistique-4502209399",
+      "source": "linkedin",
+      "date_posted": "2026-12-14",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4499013241",
+      "title": "Référent support ERP H/F",
+      "company": "Groupe Full Ace",
+      "location": "Mérignac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/r%C3%A9f%C3%A9rent-support-erp-h-f-at-groupe-full-ace-4499013241",
+      "source": "linkedin",
+      "date_posted": "2026-12-08",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4501593669",
+      "title": "Service Delivery Manager & Lead Support H/F",
+      "company": "Ynov Paris",
+      "location": "Mérignac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/service-delivery-manager-lead-support-h-f-at-ynov-paris-4501593669",
+      "source": "linkedin",
+      "date_posted": "2026-12-12",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4487034369",
+      "title": "Ingénieur Support et Déploiement des Ateliers d’Ingénierie F/H",
+      "company": "Thales",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-support-et-d%C3%A9ploiement-des-ateliers-d%E2%80%99ing%C3%A9nierie-f-h-at-thales-4487034369",
+      "source": "linkedin",
+      "date_posted": "2026-12-17",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4498690559",
+      "title": "Ingénieur poste de travail H/F",
+      "company": "Sabena technics",
+      "location": "Mérignac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-poste-de-travail-h-f-at-sabena-technics-4498690559",
+      "source": "linkedin",
+      "date_posted": "2026-12-08",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4497563481",
+      "title": "Publié le 03/12/26\nTechnicien(ne) d’accueil – Bordeaux",
+      "company": "Mission Locale Bordeaux",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/publi%C3%A9-le-03-12-26%0Atechnicien-ne-d%E2%80%99accueil-%E2%80%93-bordeaux-at-mission-locale-bordeaux-4497563481",
+      "source": "linkedin",
+      "date_posted": "2026-12-04",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4443793862",
+      "title": "Technical Support Engineer",
+      "company": "STERIS",
+      "location": "Gironde",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technical-support-engineer-at-steris-4443793862",
+      "source": "linkedin",
+      "date_posted": "2026-11-29",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
       "id": "li_4503996314",
       "title": "Administrateur Infrastructure SI",
       "company": "Approach People Recruitment",
@@ -2805,69 +3032,6 @@
       "url": "https://fr.linkedin.com/jobs/view/technicien-d%C3%A9ploiement-solutions-d%E2%80%99impression-h-f-at-groupe-lbs-4478527680",
       "source": "linkedin",
       "date_posted": "2026-10-12",
-      "contract_type": "",
-      "salary": "",
-      "score": 22,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4495323126",
-      "title": "Consultant Support Jira Confirmé (h/f)",
-      "company": "Percall Group",
-      "location": "Saint-Médard-en-Jalles",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/consultant-support-jira-confirm%C3%A9-h-f-at-percall-group-4495323126",
-      "source": "linkedin",
-      "date_posted": "2026-11-27",
-      "contract_type": "",
-      "salary": "",
-      "score": 22,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4487034369",
-      "title": "Ingénieur Support et Déploiement des Ateliers d’Ingénierie F/H",
-      "company": "Thales",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-support-et-d%C3%A9ploiement-des-ateliers-d%E2%80%99ing%C3%A9nierie-f-h-at-thales-4487034369",
-      "source": "linkedin",
-      "date_posted": "2026-12-17",
-      "contract_type": "",
-      "salary": "",
-      "score": 22,
-      "score_breakdown": {
-        "title": 17,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4443619914",
-      "title": "Administrateur Modern Workplace F/H",
-      "company": "Atos",
-      "location": "Pessac",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/administrateur-modern-workplace-f-h-at-atos-4443619914",
-      "source": "linkedin",
-      "date_posted": "2026-12-09",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -2986,6 +3150,69 @@
       }
     },
     {
+      "id": "li_4498412664",
+      "title": "Technicien Maintenance H/F",
+      "company": "Groupe Solstyce",
+      "location": "Artigues-près-Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-maintenance-h-f-at-groupe-solstyce-4498412664",
+      "source": "linkedin",
+      "date_posted": "2026-12-07",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4492184083",
+      "title": "Technicien Référent HAUTE TENSION / HTA (H/F)",
+      "company": "Equans France",
+      "location": "Pessac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/technicien-r%C3%A9f%C3%A9rent-haute-tension-hta-h-f-at-equans-france-4492184083",
+      "source": "linkedin",
+      "date_posted": "2026-11-20",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4443619914",
+      "title": "Administrateur Modern Workplace F/H",
+      "company": "Atos",
+      "location": "Pessac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/administrateur-modern-workplace-f-h-at-atos-4443619914",
+      "source": "linkedin",
+      "date_posted": "2026-12-09",
+      "contract_type": "",
+      "salary": "",
+      "score": 22,
+      "score_breakdown": {
+        "title": 17,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
       "id": "ft_9142310",
       "title": "Ingénieur Radiofréquence (H/F) - Mission en Conseil en Ingénierie - Secteur Spatial",
       "company": "Non précisé",
@@ -3046,6 +3273,27 @@
         "sector": 0,
         "recency": 5,
         "contract": 10
+      }
+    },
+    {
+      "id": "li_4496672245",
+      "title": "Inspecteur vérificateur sprinkler (H/F) Agence Aquitaine",
+      "company": "CLF SATREM",
+      "location": "Martillac",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/inspecteur-v%C3%A9rificateur-sprinkler-h-f-agence-aquitaine-at-clf-satrem-4496672245",
+      "source": "linkedin",
+      "date_posted": "2026-12-01",
+      "contract_type": "",
+      "salary": "",
+      "score": 15,
+      "score_breakdown": {
+        "title": 0,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 10,
+        "recency": 5,
+        "contract": 0
       }
     },
     {
@@ -3135,6 +3383,48 @@
       }
     },
     {
+      "id": "li_4494650448",
+      "title": "Gestionnaire d'application métier",
+      "company": "LOOM CONSULTING",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/gestionnaire-d-application-m%C3%A9tier-at-loom-consulting-4494650448",
+      "source": "linkedin",
+      "date_posted": "2026-11-25",
+      "contract_type": "",
+      "salary": "",
+      "score": 5,
+      "score_breakdown": {
+        "title": 0,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
+      "id": "li_4503433752",
+      "title": "Administrer Assurer le MCO d'une brique Amazon Connect dans un SI H/F",
+      "company": "Kicklox",
+      "location": "Bordeaux",
+      "description": "",
+      "url": "https://fr.linkedin.com/jobs/view/administrer-assurer-le-mco-d-une-brique-amazon-connect-dans-un-si-h-f-at-kicklox-4503433752",
+      "source": "linkedin",
+      "date_posted": "2026-12-17",
+      "contract_type": "",
+      "salary": "",
+      "score": 5,
+      "score_breakdown": {
+        "title": 0,
+        "skills": 0,
+        "matched_skills": [],
+        "sector": 0,
+        "recency": 5,
+        "contract": 0
+      }
+    },
+    {
       "id": "li_4504118593",
       "title": "INGENIEUR SYSTEMES & RESEAUX (H/F)",
       "company": "SOLUTEC",
@@ -3164,27 +3454,6 @@
       "url": "https://fr.linkedin.com/jobs/view/lead-infra-h-f-at-akkodis-4493679031",
       "source": "linkedin",
       "date_posted": "2026-11-23",
-      "contract_type": "",
-      "salary": "",
-      "score": 5,
-      "score_breakdown": {
-        "title": 0,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
-      "id": "li_4498749507",
-      "title": "REFERENT TECHNIQUE SHAREPOINT H/F",
-      "company": "Inetum",
-      "location": "Pessac",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/referent-technique-sharepoint-h-f-at-inetum-4498749507",
-      "source": "linkedin",
-      "date_posted": "2026-12-10",
       "contract_type": "",
       "salary": "",
       "score": 5,
@@ -3283,10 +3552,10 @@
     }
   ],
   "stats": {
-    "total": 149,
+    "total": 162,
     "sources": {
       "france_travail": 89,
-      "linkedin": 60
+      "linkedin": 73
     }
   }
 }
