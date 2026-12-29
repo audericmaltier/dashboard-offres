@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T01:28:08.770598+00:00",
+  "last_updated": "2026-12-29T14:30:07.008108+00:00",
   "jobs": [
     {
       "id": "ft_8945684",
@@ -797,7 +797,7 @@
       "description": "",
       "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-maintenance-confirm%C3%A9-e-a%C3%A9ronautique-sli-asl-h-f-at-lgm-4482944610",
       "source": "linkedin",
-      "date_posted": "2026-12-07",
+      "date_posted": "2026-12-29",
       "contract_type": "",
       "salary": "",
       "score": 55,
@@ -2052,7 +2052,7 @@
       "description": "",
       "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-en-s%C3%BBret%C3%A9-de-fonctionnement-h-f-at-lgm-4498683424",
       "source": "linkedin",
-      "date_posted": "2026-12-08",
+      "date_posted": "2026-12-29",
       "contract_type": "",
       "salary": "",
       "score": 22,
@@ -2409,7 +2409,7 @@
       "description": "",
       "url": "https://fr.linkedin.com/jobs/view/pilote-de-projet-d-industrialisation-a%C3%A9ronautique-h-f-at-segula-technologies-4489732878",
       "source": "linkedin",
-      "date_posted": "2026-12-08",
+      "date_posted": "2026-12-29",
       "contract_type": "",
       "salary": "",
       "score": 15,
@@ -2549,27 +2549,6 @@
       }
     },
     {
-      "id": "li_4498751353",
-      "title": "Site Reliability Engineer (SRE) - AI GPU Clusters",
-      "company": "Scaleway",
-      "location": "Bordeaux",
-      "description": "",
-      "url": "https://fr.linkedin.com/jobs/view/site-reliability-engineer-sre-ai-gpu-clusters-at-scaleway-4498751353",
-      "source": "linkedin",
-      "date_posted": "2026-12-10",
-      "contract_type": "",
-      "salary": "",
-      "score": 5,
-      "score_breakdown": {
-        "title": 0,
-        "skills": 0,
-        "matched_skills": [],
-        "sector": 0,
-        "recency": 5,
-        "contract": 0
-      }
-    },
-    {
       "id": "li_4497626560",
       "title": "Capgemini Engineering_INGENIEUR/INGENIEURE IVVQ électronique et radionavigation",
       "company": "Capgemini Engineering",
@@ -2655,10 +2634,10 @@
     }
   ],
   "stats": {
-    "total": 122,
+    "total": 121,
     "sources": {
       "france_travail": 67,
-      "linkedin": 55
+      "linkedin": 54
     }
   }
 }
